@@ -1,0 +1,28 @@
+{
+  "name": "oniria-arch-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for ONIRTECH architecture compliance auditing (deterministic AST-based analysis)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "oniria-arch-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "check": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0",
+    "fast-glob": "^3.3.2",
+    "ts-morph": "^24.0.0",
+    "tsconfig-paths": "^4.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
